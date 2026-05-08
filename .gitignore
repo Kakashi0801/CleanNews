@@ -13,3 +13,7 @@
 .externalNativeBuild
 .cxx
 local.properties
+
+# Kotlin/IDE caches & logs
+.kotlin/
+*.log
